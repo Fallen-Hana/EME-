@@ -1,0 +1,1 @@
+strpos(): Non-string needles will be interpreted as strings in the future. Use an explicit chr() call to preserve the current behavior
